@@ -4,6 +4,7 @@ import { useReactFlow } from "@xyflow/react";
 import { uploadFile } from "@/api";
 import "./AudioInputNode.scss";
 import { Icon } from "@iconify/react/dist/iconify.js";
+import WaveformPlayer from "@/components/controller/wave/waveform";
 
 const AudioInputNode = ({ id }: { id: string }) => {
   const { updateNodeData } = useReactFlow();
@@ -68,15 +69,9 @@ const AudioInputNode = ({ id }: { id: string }) => {
 
           {audioURL && (
             <div className="audio-node__preview">
-              <audio
-                controls
-                src={import.meta.env.VITE_BACKEND_URL + audioURL}
-                className="audio-node__player"
+              <WaveformPlayer
+                url={import.meta.env.VITE_BACKEND_URL + audioURL}
               />
-              <div className="audio-node__filename">
-                <Icon icon="fa:quote-right" />
-                {fileName}
-              </div>
             </div>
           )}
         </div>
