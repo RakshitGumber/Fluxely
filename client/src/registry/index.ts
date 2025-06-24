@@ -8,6 +8,7 @@ import {
   ConcatNode,
   FileUploadNode,
   AudioInputNode,
+  VideoInputNode,
 } from "@/node";
 import React from "react";
 
@@ -48,6 +49,12 @@ const registerNode = <T extends Record<string, any>>(
     nodeType: "file",
     label: "File",
     node: FileUploadNode,
+    group: "input",
+  });
+  registerNode({
+    nodeType: "video",
+    label: "Video",
+    node: VideoInputNode,
     group: "input",
   });
   registerNode({
