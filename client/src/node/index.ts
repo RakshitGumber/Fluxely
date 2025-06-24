@@ -5,3 +5,4 @@ export { SendMailNode } from "./sendMail";
 export { SummarizeNode } from "./summarize";
 export { VariableNode } from "./variable";
 export * from "./function";
+export * from "./input";

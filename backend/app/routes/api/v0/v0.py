@@ -4,6 +4,7 @@ from app.routes.api.v0 import auth
 from app.routes.api.v0 import flow
 from app.routes.api.v0 import pipelines
 from app.routes.api.v0 import earlyuser
+from app.routes.api.v0 import uploads
 
 router = APIRouter()
 
@@ -11,6 +12,7 @@ router = APIRouter()
 router.include_router(auth.router, prefix="/auth")
 router.include_router(flow.router, prefix="/flow")
 router.include_router(earlyuser.router, prefix="/join")
+router.include_router(uploads.router, prefix="/uploads")
 router.include_router(pipelines.pipelines)
 
 

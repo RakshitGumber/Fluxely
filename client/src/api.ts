@@ -38,3 +38,14 @@ export const updateFlow = (
     edges?: string;
   }
 ) => api.patch(`/flow/${id}`, data);
+
+export const uploadFile = (file: File) => {
+  const formData = new FormData();
+  formData.append("file", file);
+
+  return api.post("/uploads", formData, {
+    headers: {
+      "Content-Type": "multipart/form-data",
+    },
+  });
+};

@@ -6,6 +6,8 @@ import {
   GeminiNode,
   SendMailNode,
   ConcatNode,
+  FileUploadNode,
+  AudioInputNode,
 } from "@/node";
 import React from "react";
 
@@ -41,6 +43,18 @@ const registerNode = <T extends Record<string, any>>(
     label: "Concat",
     node: ConcatNode,
     group: "Function",
+  });
+  registerNode({
+    nodeType: "file",
+    label: "File",
+    node: FileUploadNode,
+    group: "input",
+  });
+  registerNode({
+    nodeType: "audio",
+    label: "Audio",
+    node: AudioInputNode,
+    group: "input",
   });
 })();
 

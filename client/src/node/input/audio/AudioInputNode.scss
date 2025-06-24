@@ -1,0 +1,60 @@
+.audio-node {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 13px;
+
+  &__input {
+    font-size: 13px;
+  }
+
+  &__status {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: #3b82f6;
+    font-weight: 500;
+
+    .spinner {
+      animation: spin 1s linear infinite;
+    }
+  }
+
+  &__error {
+    color: #ef4444;
+    font-size: 12px;
+    font-style: italic;
+  }
+
+  &__preview {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-top: 0.5rem;
+
+    .audio-node__player {
+      width: 100%;
+    }
+
+    .audio-node__filename {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 12px;
+      color: #16a34a;
+
+      .icon-success {
+        color: #16a34a;
+      }
+    }
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
