@@ -32,3 +32,6 @@ __pycache__
 .tanstack
 
 uploads
+target
+
+fluxely.egg-info
