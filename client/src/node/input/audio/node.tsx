@@ -3,7 +3,6 @@ import { useState } from "react";
 import { useReactFlow } from "@xyflow/react";
 import { uploadFile } from "@/api";
 import "./AudioInputNode.scss";
-import { Icon } from "@iconify/react/dist/iconify.js";
 import WaveformPlayer from "@/components/controller/wave/waveform";
 
 const AudioInputNode = ({ id }: { id: string }) => {

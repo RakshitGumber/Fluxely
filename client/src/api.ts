@@ -49,3 +49,14 @@ export const uploadFile = (file: File) => {
     },
   });
 };
+
+export const transcribeFile = (file: File) => {
+  const formData = new FormData();
+  formData.append("file", file);
+  return api.post("/transcribe", formData, {
+    headers: { "Content-Type": "multipart/form-data" },
+  });
+};
+
+export const transcribeFromUrl = (fileUrl: string) =>
+  api.post("/transcribe/from-url", { fileUrl });

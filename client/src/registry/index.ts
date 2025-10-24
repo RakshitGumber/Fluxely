@@ -9,6 +9,7 @@ import {
   FileUploadNode,
   AudioInputNode,
   VideoInputNode,
+  TranscribeNode,
 } from "@/node";
 import React from "react";
 
@@ -62,6 +63,12 @@ const registerNode = <T extends Record<string, any>>(
     label: "Audio",
     node: AudioInputNode,
     group: "input",
+  });
+  registerNode({
+    nodeType: "transcribe",
+    label: "Transcribe",
+    node: TranscribeNode,
+    group: "utility",
   });
 })();
 
