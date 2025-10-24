@@ -1,6 +1,12 @@
 from fastapi import FastAPI
 from fastapi.responses import JSONResponse
 
+from fastapi.staticfiles import StaticFiles
+import os
+
+os.makedirs("uploads", exist_ok=True)
+
+
 from sqlmodel import SQLModel
 
 from app.database import engine
@@ -61,6 +67,9 @@ app.add_middleware(
 @app.on_event("startup")
 def on_startup():
     SQLModel.metadata.create_all(engine)
+
+
+app.mount("/uploads", StaticFiles(directory="uploads"), name="uploads")
 
 
 app.add_middleware(LogRequestsMiddleware)
