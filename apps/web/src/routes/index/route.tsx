@@ -1,4 +1,4 @@
-import Editor from "@/layout/editor";
+import Editor from "@/editor/editor";
 import { createFileRoute } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/")({

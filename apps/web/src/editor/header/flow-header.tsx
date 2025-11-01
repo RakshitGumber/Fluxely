@@ -1,41 +1,28 @@
-import { ThemeController } from "@/components/controller";
-import { Icon } from "@iconify/react/dist/iconify.js";
 import "./flow-header.scss";
-import { useEffect, useRef, useState } from "react";
-import { useOnClickOutside } from "usehooks-ts";
-// import { useFlowStore } from "@/store/flowStore";
-import { useParams } from "@tanstack/react-router";
+// import { useRef, useState } from "react";
+// import { useOnClickOutside } from "usehooks-ts";
 
-const FlowHeader = ({ onInteraction }: { onInteraction: () => void }) => {
-  const [flowName, setFlowName] = useState(() => {
-    return sessionStorage.getItem("name") ?? "Untitled";
-  });
+const FlowHeader = () => {
+  // const [flowName, _] = useState(() => {});
 
-  useEffect(() => {
-    sessionStorage.setItem("name", flowName);
-  }, [flowName]);
+  // const [editName, setEditName] = useState(false);
 
-  const [editName, setEditName] = useState(false);
-  // const updateFlow = useFlowStore((s) => s.updateFlow);
-  // const { flowId } = useParams({ strict: false });
+  // const ref = useRef(null);
 
-  const ref = useRef(null);
-
-  useOnClickOutside(ref, () => {
-    if (editName) {
-      setEditName(false);
-      // @ts-ignore
-      updateFlow(flowId, flowName);
-    }
-  });
+  // useOnClickOutside(ref, () => {
+  //   if (editName) {
+  //     setEditName(false);
+  //     // @ts-ignore
+  //     updateFlow(flowId, flowName);
+  //   }
+  // });
 
   return (
     <header className="flow-header">
       <div className="flux-actions">
-        <div
+        {/* <div
           onClick={() => {
             setEditName(true);
-            onInteraction();
           }}
           ref={ref}
           className="edit-name"
@@ -63,17 +50,15 @@ const FlowHeader = ({ onInteraction }: { onInteraction: () => void }) => {
             </button>
             <button
               onClick={() => {
-                // @ts-ignore
                 updateFlow(flowId);
               }}
             >
               <Icon icon="qlementine-icons:save-24" />
             </button>
           </>
-        )}
+        )} */}
       </div>
       <div className="action-buttons">
-        <ThemeController />
         <button className="create-button">Create New</button>
       </div>
     </header>
