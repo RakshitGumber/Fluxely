@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { Node, NodeHeader, NodeContent } from "@/components/base";
+import { Node, NodeHeader, NodeContent } from "@/components/node/node";
 import {
   useHandleConnections,
   useNodesData,

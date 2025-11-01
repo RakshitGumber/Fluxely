@@ -1,4 +1,5 @@
-import { TextNode, VariableNode } from "@/node";
+import { TextNode } from "@/node/text/node";
+import { VariableNode } from "@/node/variable/node";
 import React from "react";
 
 interface DraggableNodesRegistration<T extends Record<string, any>> {

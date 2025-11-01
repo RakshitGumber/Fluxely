@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { NodeTemplate } from "@/components/base";
+import { NodeTemplate } from "@/components/node/node";
 import { useReactFlow } from "@xyflow/react";
 
 // Define types for variable objects
