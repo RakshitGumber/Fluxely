@@ -1,1 +1,0 @@
-export { SendMailNode } from "./node";

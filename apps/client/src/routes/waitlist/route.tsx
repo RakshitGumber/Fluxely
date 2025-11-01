@@ -1,7 +1,6 @@
-import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 
 import "./waitlist.scss";
-import { Icon } from "@iconify/react/dist/iconify.js";
 // import { Icon } from "@iconify/react/dist/iconify.js";
 
 export const Route = createFileRoute("/waitlist")({
@@ -9,7 +8,7 @@ export const Route = createFileRoute("/waitlist")({
 });
 
 function RouteComponent() {
-  const navigate = useNavigate();
+  // const navigate = useNavigate();
 
   return (
     <main className="hero">
@@ -24,13 +23,13 @@ function RouteComponent() {
           </Link> */}
         </div>
         <div className="nav-item">
-          <Link to="/try/flow">
+          {/* <Link to="/try/flow">
             <div>
               <h2>Try</h2>
               <h1>Create Flow</h1>
             </div>
             <Icon icon="ooui:link-external-ltr" className="icon"></Icon>
-          </Link>
+          </Link> */}
         </div>
       </nav>
       <div className="text">
@@ -47,9 +46,9 @@ function RouteComponent() {
         </div>
       </div>
       <div className="iso-container">
-        <button onClick={() => navigate({ to: "/preregister" })}>
+        {/* <button onClick={() => navigate({ to: "/preregister" })}>
           Join Waitlist
-        </button>
+        </button> */}
         <span>Your freedom engine is coming.</span>
       </div>
 
