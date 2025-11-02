@@ -1,6 +1,7 @@
 import "./flow-header.scss";
 // import { useRef, useState } from "react";
 // import { useOnClickOutside } from "usehooks-ts";
+import SaveButton from "../../saveButton/SaveButton";
 
 const FlowHeader = () => {
   // const [flowName, _] = useState(() => {});
@@ -20,6 +21,7 @@ const FlowHeader = () => {
   return (
     <header className="flow-header">
       <div className="flux-actions">
+        <SaveButton></SaveButton>
         {/* <div
           onClick={() => {
             setEditName(true);

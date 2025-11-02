@@ -5,7 +5,8 @@ const header: React.FC = () => {
     <>
       <header className="main-header">
         <div className="header-container">
-          <div className="action-button"></div>
+          <div className="action-button">
+          </div>
         </div>
       </header>
     </>

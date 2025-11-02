@@ -81,15 +81,13 @@ export const Node: React.FC<NodeProps> = ({
       {source &&
         source.map(({ id, style }, i) => (
           <Handle
-            type="source" // Fixed typo from "taget" to "source"
+            type="source"
             position={Position.Right}
             id={id}
             key={id}
             style={{
               top: `${
-                source.length > 1
-                  ? ((i + 1) * 100) / (source.length + 1) // Fixed from target.length to source.length
-                  : "50"
+                source.length > 1 ? ((i + 1) * 100) / (source.length + 1) : "50"
               }%`,
               ...style,
             }}
