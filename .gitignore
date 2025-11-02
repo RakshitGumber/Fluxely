@@ -35,3 +35,5 @@ uploads
 target
 
 fluxely.egg-info
+
+test.db

@@ -1,5 +1,9 @@
 from fastapi import FastAPI
-from .routes.routes import routes
+from app.db.database import Base, engine
+from .routes.api import routes
+
+
+Base.metadata.create_all(bind=engine)
 
 app = FastAPI()
 
