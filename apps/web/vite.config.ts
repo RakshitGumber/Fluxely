@@ -4,7 +4,7 @@ import viteReact from "@vitejs/plugin-react";
 import { tanstackRouter } from "@tanstack/router-plugin/vite";
 
 export default defineConfig({
-  plugins: [tanstackRouter({ autoCodeSplitting: true }), viteReact()],
+  plugins: [tanstackRouter(), viteReact()],
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
